@@ -1,1 +1,1 @@
-rw-r1-callee-repo-deny-unscoped 1797117847
+rw-r2-callee-repo-deny-callee-path 1797117880
