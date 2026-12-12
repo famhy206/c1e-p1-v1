@@ -1,1 +1,1 @@
-act-a-actionrepo-unscoped-allow 1797118508
+act-b-actionrepo-restrict-other 1797118536
