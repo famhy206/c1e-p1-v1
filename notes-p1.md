@@ -1,1 +1,1 @@
-rw-a-callee-repo-unscoped-allow 1797117683
+rw-b-callee-repo-scoped-allow 1797117711
